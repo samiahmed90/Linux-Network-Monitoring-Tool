@@ -1,0 +1,45 @@
+==========================================
+       NETWORK MONITORING TOOL
+==========================================
+Report Date: Thu Dec  3 10:07:32 PM UTC 2026
+==========================================
+
+==========================================
+Checking server: 192.168.70.11
+==========================================
+Network Status: ONLINE
+Hostname: server-01
+Project Network IP: 192.168.70.11/24
+Uptime: up 1 hour, 36 minutes
+CPU Cores: 4
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.7Gi       260Mi        45Mi       2.2Gi       2.1Gi
+Swap:          4.0Gi       992Ki       4.0Gi
+
+Disk Information:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        45G   33G   10G  77% /
+
+==========================================
+Checking server: 192.168.70.12
+==========================================
+Network Status: ONLINE
+Hostname: server-02
+Project Network IP: 192.168.70.12/24
+Uptime: up 1 hour, 36 minutes
+CPU Cores: 4
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.7Gi       243Mi        45Mi       2.2Gi       2.2Gi
+Swap:          4.0Gi       616Ki       4.0Gi
+
+Disk Information:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        45G   33G   10G  77% /
+
+==========================================
+       MONITORING COMPLETED
+==========================================

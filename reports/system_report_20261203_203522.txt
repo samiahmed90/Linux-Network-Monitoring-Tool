@@ -1,0 +1,76 @@
+================================================
+       NETWORK MONITORING REPORT
+================================================
+Report Date: Thu Dec  3 08:35:22 PM UTC 2026
+
+================================================
+Checking server: 192.168.70.11
+================================================
+
+Checking server: 192.168.70.11
+Network Status: ONLINE
+
+Connecting through SSH...
+
+Remote System Information
+-------------------------
+Hostname: server-01
+Project Network IP: 192.168.70.11/24
+Uptime: up 5 minutes
+CPU Cores: 4
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.3Gi       298Mi        28Mi       2.5Gi       2.5Gi
+Swap:          4.0Gi       324Ki       4.0Gi
+
+Disk Information:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        45G   33G  9.9G  77% /
+
+Server Health Information
+-------------------------
+CPU Load Average: 0.17
+Memory Usage: 33%
+Disk Usage: 77%
+Health Status: HEALTHY
+
+SSH Status: CONNECTION SUCCESSFUL
+
+================================================
+Checking server: 192.168.70.12
+================================================
+
+Checking server: 192.168.70.12
+Network Status: ONLINE
+
+Connecting through SSH...
+
+Remote System Information
+-------------------------
+Hostname: server-02
+Project Network IP: 192.168.70.12/24
+Uptime: up 5 minutes
+CPU Cores: 4
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.3Gi       281Mi        28Mi       2.5Gi       2.5Gi
+Swap:          4.0Gi       304Ki       4.0Gi
+
+Disk Information:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        45G   33G   10G  77% /
+
+Server Health Information
+-------------------------
+CPU Load Average: 0.19
+Memory Usage: 33%
+Disk Usage: 77%
+Health Status: HEALTHY
+
+SSH Status: CONNECTION SUCCESSFUL
+
+================================================
+       REPORT GENERATION COMPLETED
+================================================
